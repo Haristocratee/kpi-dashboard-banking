@@ -9,6 +9,12 @@
 
 ---
 
+
+## Visualisation
+
+![Évolution mensuelle du PNB · Classement agences · Répartition par produit · KPI](assets/viz_2_banking.png)
+
+> *Évolution mensuelle du PNB · Classement agences · Répartition par produit · KPI*
 ## 🎯 Contexte métier
 
 Ce projet simule l'environnement analytique d'un Data Analyst en banque de détail — directement inspiré de mon stage chez **Afriland First Bank**. Il couvre le cycle complet : modélisation des données → requêtes SQL → visualisation décisionnelle.
